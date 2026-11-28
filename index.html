@@ -1,0 +1,405 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Adael Jacho — Desarrollador Full-Stack</title>
+    <meta
+      name="description"
+      content="Portafolio de Adael Jacho, desarrollador full-stack en Quito, Ecuador."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Figtree:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <nav>
+      <div class="wrap">
+        <a class="logo" href="#hero">Portfolio</a>
+        <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+        <ul class="nav-links">
+          <li><a href="#sobre-mi">Sobre mí</a></li>
+          <li><a href="#experiencia">Experiencia</a></li>
+          <li><a href="#proyecto">Proyecto</a></li>
+          <li><a href="#stack">Habilidades</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <header id="hero">
+      <div class="hero-orb orb-one" aria-hidden="true"></div>
+      <div class="hero-orb orb-two" aria-hidden="true"></div>
+      <div class="hero-grid-lines" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Adael<br />Jacho</h1>
+          <p class="role">Desarrollador Full-Stack en Quito</p>
+          <p class="mute">
+            Construyo aplicaciones web rápidas, escalables y fáciles de
+            mantener, con una experiencia de usuario clara.
+          </p>
+          <div class="cta">
+            <a class="btn fill" href="#proyecto">Ver mi proyecto</a>
+            <a class="btn" href="#contacto">Escríbeme</a>
+          </div>
+        </div>
+        <figure class="slot portrait">
+          <img
+            src="IMAGENES/YO.jpeg"
+            alt="Retrato de Adael Jacho"
+          />
+          <span class="portrait-label">Adael Jacho</span>
+        </figure>
+      </div>
+      <a class="scroll-cue" href="#sobre-mi" aria-label="Ir a Sobre mí">
+        <span></span>
+      </a>
+    </header>
+
+    <section id="sobre-mi">
+      <div class="wrap about">
+        <div>
+          <h2>Sobre mí</h2>
+          <p>
+            Desarrollador de software especializado en aplicaciones web con
+            React, Node.js y bases de datos SQL. Combino una experiencia de
+            usuario clara con buenas prácticas de ingeniería para entregar
+            productos que escalan.
+          </p>
+          <p class="mute" style="margin-top: 1rem">
+            Fuera del código me interesa la tecnología, la inteligencia
+            artificial, el diseño y el fútbol.
+          </p>
+        </div>
+        <div class="facts">
+          <div><small>Ubicación</small>Quito, Ecuador</div>
+          <div><small>Idiomas</small>Español (nativo) · Inglés (B1)</div>
+          <div>
+            <small>Formación</small>Ingeniería de Software, Universidad de Buenos Aires
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experiencia">
+      <div class="wrap">
+        <h2>Experiencia</h2>
+        <div class="tl">
+          <article class="job">
+            <time>Ene 2024 – Actualidad · Quito</time>
+            <h3>Desarrollador Full-Stack</h3>
+            <div class="mute">AndeSoft Labs</div>
+            <ul>
+              <li>
+                Desarrollo y mantenimiento de plataformas web para clientes de
+                comercio y servicios.
+              </li>
+              <li>
+                Optimización de consultas y componentes: cargas ~30% más rápidas
+                en módulos clave.
+              </li>
+              <li>
+                React, TypeScript, Node.js, PostgreSQL, Docker, Git y APIs REST.
+              </li>
+            </ul>
+          </article>
+          <article class="job">
+            <time>Jul 2022 – Dic 2023 · Quito</time>
+            <h3>Desarrollador Front-End</h3>
+            <div class="mute">Nova Digital</div>
+            <ul>
+              <li>
+                Interfaces responsivas y componentes reutilizables para
+                aplicaciones web.
+              </li>
+              <li>
+                Trabajo con diseño y backend en Scrum, con control de versiones
+                en Git.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyecto">
+      <div class="wrap">
+        <h2>Proyecto destacado</h2>
+        <div class="project">
+          <figure class="slot">
+            <img
+              src="IMAGENES/EDUKA.png"
+              alt="Vista previa de la plataforma EDUKA"
+            />
+          </figure>
+          <div>
+            <h3 style="font-size: 2.4rem">EDUKA</h3>
+            <p class="mute" style="margin: 0.3rem 0 1rem">
+              Plataforma de educación
+            </p>
+            <p>
+              Plataforma web para la gestión de cursos y estudiantes, con paneles de administración y seguimiento de progreso. Permite a los instructores crear cursos, asignar tareas y evaluar el desempeño de los estudiantes.
+            </p>
+            <div class="tags">
+              <span>React</span><span>Node.js</span><span>PostgreSQL</span
+              ><span>Docker</span><span>REST API</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack">
+      <div class="wrap">
+        <h2>Habilidades</h2>
+        <div class="stack">
+          <div>
+            <h3>Tecnologías</h3>
+            <div class="tags">
+              <span>JavaScript</span><span>CSS</span><span>React</span
+              ><span>Python</span><span>SQL</span><span>Git</span>
+            </div>
+          </div>
+          <div>
+            <h3>Herramientas</h3>
+            <div class="tags">
+              <span>PostgreSQL</span><span>MySQL</span><span>GitHub</span
+              ><span>VS Code</span>
+            </div>
+          </div>
+        </div>
+        <div class="edu">
+          <div>
+            <h3>Educación</h3>
+            <div class="item">
+              <time class="mute">2017 – 2022 · Buenos Aires, Argentina</time>
+              <h3>Ingeniería de Software</h3>
+              <p class="mute">
+                Universidad de Buenos Aires. Algoritmos, bases de
+                datos, arquitectura de sistemas, ingeniería web y gestión de
+                proyectos.
+              </p>
+            </div>
+          </div>
+          <div>
+            <h3>Cursos y certificaciones</h3>
+            <div class="item">
+              <strong>Cloud Fundamentals</strong>
+              <div class="mute">AWS Academy · 2023</div>
+            </div>
+            <div class="item">
+              <strong>Scrum Fundamentals</strong>
+              <div class="mute">ScrumStudy · 2022</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="wrap">
+        <h2>Envíame un mensaje</h2>
+        <p class="mute" style="margin: 0 auto">
+          Tu correo no será publicado. Todos los campos son obligatorios.
+        </p>
+        <form id="form" action="contact.php" method="post" novalidate>
+          <div class="f">
+            <label for="name">Nombre*</label
+            ><input
+              id="name"
+              name="name"
+              placeholder="Tu nombre"
+              autocomplete="name"
+            />
+            <div class="err" data-for="name"></div>
+          </div>
+          <div class="f">
+            <label for="email">Correo*</label
+            ><input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="Tu correo"
+              autocomplete="email"
+            />
+            <div class="err" data-for="email"></div>
+          </div>
+          <div class="f full">
+            <label for="message">Mensaje*</label
+            ><textarea
+              id="message"
+              name="message"
+              placeholder="Mensaje"
+            ></textarea>
+            <div class="err" data-for="message"></div>
+          </div>
+          <input
+            class="hp"
+            name="website"
+            tabindex="-1"
+            autocomplete="off"
+            aria-hidden="true"
+          />
+          <div class="bar">
+            <button class="btn" type="submit" id="send">Enviar mensaje</button>
+            <div class="info">
+              <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1" target="_blank">+593 888 71712</a>
+              <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1" target="_blank">adaeljachopinto@gmail.com</a>
+            </div>
+          </div>
+          <div id="status" role="status"></div>
+        </form>
+      </div>
+    </section>
+
+    <div class="rick_roll">
+      <a class="btn fill" href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1" target="_blank">BOTON SECRETO</a>
+    </div>
+
+    <footer>
+      <div class="wrap">
+        <span>© <span id="yr"></span> Adael Jacho · Quito, Ecuador</span>
+          <span>
+            <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1" target="_blank">linkedin</a>
+          </span>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("yr").textContent = new Date().getFullYear();
+
+      const menuButton = document.querySelector(".menu-toggle");
+      const navLinks = document.querySelector(".nav-links");
+      menuButton.addEventListener("click", () => {
+        const open = menuButton.getAttribute("aria-expanded") === "true";
+        menuButton.setAttribute("aria-expanded", String(!open));
+        menuButton.setAttribute("aria-label", open ? "Abrir menú" : "Cerrar menú");
+        navLinks.classList.toggle("open", !open);
+        document.body.classList.toggle("menu-open", !open);
+      });
+      navLinks.querySelectorAll("a").forEach((link) =>
+        link.addEventListener("click", () => {
+          menuButton.setAttribute("aria-expanded", "false");
+          menuButton.setAttribute("aria-label", "Abrir menú");
+          navLinks.classList.remove("open");
+          document.body.classList.remove("menu-open");
+        }),
+      );
+
+      const progress = document.querySelector(".scroll-progress");
+      const updateProgress = () => {
+        const total = document.documentElement.scrollHeight - window.innerHeight;
+        progress.style.transform = `scaleX(${total > 0 ? window.scrollY / total : 0})`;
+      };
+      window.addEventListener("scroll", updateProgress, { passive: true });
+      updateProgress();
+
+      const links = [...document.querySelectorAll(".nav-links a")];
+      const io = new IntersectionObserver(
+        (es) =>
+          es.forEach((en) => {
+            if (en.isIntersecting)
+              links.forEach((a) =>
+                a.classList.toggle(
+                  "on",
+                  a.getAttribute("href") === "#" + en.target.id,
+                ),
+              );
+          }),
+        { rootMargin: "-45% 0px -50% 0px" },
+      );
+      document.querySelectorAll("section").forEach((s) => io.observe(s));
+
+      const revealTargets = document.querySelectorAll(
+        "section h2, .about > *, .job, .project > *, .stack > *, .edu > *, #contacto form",
+      );
+      revealTargets.forEach((element) => element.classList.add("reveal"));
+      const revealObserver = new IntersectionObserver(
+        (entries) =>
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("visible");
+              revealObserver.unobserve(entry.target);
+            }
+          }),
+        { threshold: 0.12 },
+      );
+      revealTargets.forEach((element) => revealObserver.observe(element));
+
+      if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
+        document.querySelectorAll(".portrait, .project .slot").forEach((card) => {
+          card.addEventListener("pointermove", (event) => {
+            const rect = card.getBoundingClientRect();
+            const x = (event.clientX - rect.left) / rect.width - 0.5;
+            const y = (event.clientY - rect.top) / rect.height - 0.5;
+            card.style.transform = `perspective(900px) rotateY(${x * 4}deg) rotateX(${y * -4}deg)`;
+          });
+          card.addEventListener("pointerleave", () => {
+            card.style.transform = "";
+          });
+        });
+      }
+
+      const form = document.getElementById("form"),
+        status = document.getElementById("status"),
+        send = document.getElementById("send");
+      const msgs = {
+        name: "El campo nombre es obligatorio.",
+        email: "El campo correo es obligatorio.",
+        message: "El campo mensaje es obligatorio.",
+      };
+      const setErr = (k, t) =>
+        (form.querySelector(`[data-for="${k}"]`).textContent = t || "");
+
+      form.addEventListener("submit", async (e) => {
+        e.preventDefault();
+        status.textContent = "";
+        status.className = "";
+        let bad = false;
+        for (const k of ["name", "email", "message"]) {
+          const v = form[k].value.trim();
+          let t = "";
+          if (!v) t = msgs[k];
+          else if (k === "email" && !/^\S+@\S+\.\S+$/.test(v))
+            t = "Escribe un correo válido.";
+          setErr(k, t);
+          if (t) bad = true;
+        }
+        if (bad) return;
+        send.disabled = true;
+        send.textContent = "Enviando…";
+        try {
+          const res = await fetch("contact.php", {
+            method: "POST",
+            body: new FormData(form),
+          });
+          const data = await res.json();
+          if (data.ok) {
+            form.reset();
+            status.textContent = "Mensaje enviado. Te responderé pronto.";
+            status.className = "ok";
+          } else {
+            Object.entries(data.errors || {}).forEach(([k, t]) => setErr(k, t));
+            status.textContent = data.message || "";
+            status.className = "bad";
+          }
+        } catch (err) {
+          status.textContent =
+            "No se pudo conectar con el servidor. Abre el sitio desde un servidor PHP (por ejemplo XAMPP).";
+          status.className = "bad";
+        }
+        send.disabled = false;
+        send.textContent = "Enviar mensaje";
+      });
+    </script>
+  </body>
+</html>
